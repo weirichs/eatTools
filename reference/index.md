@@ -131,6 +131,9 @@
 - [`tableUnlist()`](https://weirichs.github.io/eatTools/reference/tableUnlist.rd)
   : Frequency table for data frames, e.g. across multiple columns
 
+- [`timeFormat()`](https://weirichs.github.io/eatTools/reference/timeFormat.md)
+  : Displays time differences in a well-arranged manner
+
 - [`whereAre()`](https://weirichs.github.io/eatTools/reference/whereAre.rd)
   : Matches a scalar with elements of a vector.
 
