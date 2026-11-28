@@ -1,4 +1,7 @@
+# eatTools 0.7.11
+
 * exclude regular expressions from string reverse in `halveString()`
+* new function `timeFormat()` adjusts the display of time differences to the seconds, minutes, or hours format, depending on the length.
 
 # eatTools 0.7.10
 
